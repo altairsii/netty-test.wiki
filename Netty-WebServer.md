@@ -1,5 +1,4 @@
-## Netty构建web服务器
-Netty+netty-router搭建web服务器
+### Netty+netty-router搭建web服务器
 ChannelHandler--> CombinedChannelDuplexHandler<HttpRequestDecoder,HttpResponseEncoder>
               --> HttpObjectAggregator
               --> io.netty.handler.codec.http.router.Handler（Router）
