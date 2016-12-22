@@ -3,7 +3,7 @@
 
 服务端监听流程
 bind-->初始化并注册（initAndRegister）-->获取channel并初始化-->通过线程组注册（group().register(channel)）-->MultithreadEventLoopGroup.next().register(channel, promise)-->AbstractChannel#AbstractUnsafe.register提交线程组执行注册操作
--->线程组执行register0(ChannelPromise promise)进行实际注册操作。
+-->线程组执行Unsafe.register0(ChannelPromise promise)进行实际注册操作。
 
 Fork/Join
 java7提供用于并行执行任务的框架，将一个大任务分隔为小任务交由任务队列执行。最后将结果整合为大任务的结果。
